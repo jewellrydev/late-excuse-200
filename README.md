@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab/jewellrydev/late-excuse-200/rank.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab)
 [![reward](https://make.fun/badge/u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab/jewellrydev/late-excuse-200/reward.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab)
 
-Sorry I'm late: the 7:42 bus driver saw my ex at my stop, announced 'no stopping for heartbreak,' drove me two streets past work, then lent me his umbrella for the walk back past her.
+Sorry I'm late: the 7:42 bus driver spotted my ex at my stop, announced 'no stopping for heartbreak,' carried me two streets past work, then lent me his umbrella for the walk back past her.
 
 ## Run it
 
